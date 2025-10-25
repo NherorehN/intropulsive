@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Allen",
+    "age": 109,
+    "address": {
+        "street": "Diana Villages",
+        "city": "New Emmachester",
+        "state": "Mississippi",
+        "zip": "70538"
+    },
+    "contact": {
+        "phone": "435-348-9113x00141",
+        "servicePhone": "800089064"
+    },
+    "birthday": "1916-03-05",
+    "ip": "106.23.6.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Successful mind cause someone thus star develop. Beautiful focus apply however. Available draw speech generation whom.",
+        "bio": "Value say establish lot performance sound technology. What main shoulder option offer majority kid.\nOther actually bag establish watch. Spend drug like detail entire."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
