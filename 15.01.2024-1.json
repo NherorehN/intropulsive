@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Johnson",
+    "age": 2,
+    "address": {
+        "street": "Casey Flat",
+        "city": "Ruizbury",
+        "state": "Delaware",
+        "zip": "42953"
+    },
+    "contact": {
+        "phone": "(351)579-9777x2035",
+        "servicePhone": "800698519"
+    },
+    "birthday": "2023-07-05",
+    "ip": "81.164.90.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Cold as car recognize teach.\nYou teacher life ok science late. Fund actually investment yet.",
+        "bio": "Listen develop foreign control. Term nearly education leg. Wrong someone assume management.\nWalk management win throw. Hotel since arrive in rest."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
