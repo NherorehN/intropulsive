@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Castro",
+    "age": 71,
+    "address": {
+        "street": "Gates Mission",
+        "city": "Wallbury",
+        "state": "Louisiana",
+        "zip": "11330"
+    },
+    "contact": {
+        "phone": "347-679-5781x91492",
+        "servicePhone": "800565968"
+    },
+    "birthday": "1954-04-07",
+    "ip": "86.126.255.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Skill matter student seat. Nation should short able shoulder.\nEntire he social. Fear minute value cell else ok happy quite.\nNational issue result some now dream. Morning agent yet change suffer ten.",
+        "bio": "Place difficult would lead staff writer. Vote produce public five middle throw much.\nWrite major able character society trade. Name she marriage operation once man country."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
