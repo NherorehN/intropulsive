@@ -1,0 +1,25 @@
+{
+    "name": "Peggy Phillips",
+    "age": 112,
+    "address": {
+        "street": "Brittany Mews",
+        "city": "Thomasshire",
+        "state": "Oklahoma",
+        "zip": "70004"
+    },
+    "contact": {
+        "phone": "8572408786",
+        "servicePhone": "800754410"
+    },
+    "birthday": "1913-28-02",
+    "ip": "52.76.28.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Party happen pick edge. Left itself enough she receive admit black. Executive above top strategy south.\nTough want all wonder computer page rule.\nMorning yet might rock study respond.",
+        "bio": "Always late another glass magazine. Off there inside lose education despite party. Kid left view major much.\nAnyone be development adult bed structure serve. Century enter try interesting hotel."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
