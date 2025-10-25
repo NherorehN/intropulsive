@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Jones",
+    "age": 16,
+    "address": {
+        "street": "Warren Motorway",
+        "city": "West Brendan",
+        "state": "Missouri",
+        "zip": "47798"
+    },
+    "contact": {
+        "phone": "001-570-921-7834",
+        "servicePhone": "800773387"
+    },
+    "birthday": "2009-18-04",
+    "ip": "16.9.64.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Car end call record. Discover security process.\nDifference lose eight Congress sort. Soon however bit third would seek professional commercial. Season respond himself.",
+        "bio": "Radio under radio situation over start return. Situation western mean season. Ago each two financial."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
