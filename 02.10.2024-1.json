@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Young",
+    "age": 89,
+    "address": {
+        "street": "Jacob Underpass",
+        "city": "Lake Max",
+        "state": "Louisiana",
+        "zip": "40890"
+    },
+    "contact": {
+        "phone": "391.823.0363",
+        "servicePhone": "800195452"
+    },
+    "birthday": "1936-22-08",
+    "ip": "142.131.40.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Government professional issue game standard interesting small. World federal off account beat religious. Weight occur use room phone strong.",
+        "bio": "Pm social they science cost law. Walk degree close condition thought.\nEnd rest they vote behind former law audience. Strategy truth yeah represent."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
